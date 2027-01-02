@@ -402,6 +402,8 @@ td code { font-size: 0.85em; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 tr.linkrow:hover { background: rgba(255, 255, 255, 0.03); }
 thead th.sortable { cursor: pointer; user-select: none; }
+thead th.sortable > button { all: unset; cursor: pointer; }
+thead th.sortable > button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 thead th.sortable:hover { color: var(--fg-pure); }
 thead th.sort-asc::after { content: ' ▲'; color: var(--accent); }
 thead th.sort-desc::after { content: ' ▼'; color: var(--accent); }
